@@ -162,7 +162,14 @@
     "sell_history": [],
     "total_shares_bought": 0,
     "total_shares_sold": 0,
-    "pending_signal": null,
+    "pending_signal": {
+      "id": "3f46242745d0488aaf10788fea2e47cb",
+      "date": "2026-12-22",
+      "etf_price": 2.3,
+      "anchor_etf_price": 2.473,
+      "drop_pct": -6.9956,
+      "suggested_share_no": 1
+    },
     "paused": false,
     "snooze_until": null,
     "skip_buy_below_price": null,
